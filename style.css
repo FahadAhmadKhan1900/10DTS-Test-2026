@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222222;
+}
+
+/* Header */
+
+header {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 1px;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: #1f2937;
+    text-align: center;
+    padding: 15px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0;
+  padding: 15px 25px;
+}
+
+nav a:hover {
+    color: #facc15;
+  background-color: Green;
+ 
+}
+
+/* Hero section */
+
+.hero {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.hero a {
+    display: inline-block;
+    background-color: #14532d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.hero a:hover {
+    background-color: #166534;
+}
+
+/* Main content */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+main h2 {
+    text-align: center;
+    color: #14532d;
+}
+
+.content-box {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
